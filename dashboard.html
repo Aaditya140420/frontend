@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>GenMind | Grow Your Inner Peace</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Noto+Sans:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#9DB2BF",
+                        "accent-pink": "#FAD4D4",
+                        "accent-yellow": "#F9F5EB",
+                        "forest-sky": "#E4FBFF",
+                        "forest-green": "#7AA874",
+                        "forest-deep": "#466840",
+                        "river-blue": "#B9E9FC",
+                    },
+                    fontFamily: {
+                        "display": ["Lexend", "sans-serif"],
+                        "sans": ["Noto Sans", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "1.5rem", "xl": "2.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style type="text/tailwindcss">
+        @layer utilities {
+            .forest-gradient {
+                background: linear-gradient(180deg, #E4FBFF 0%, #DFFFD8 40%, #B5CB99 100%);
+            }
+            .glass-panel {
+                background: rgba(255, 255, 255, 0.4);
+                backdrop-filter: blur(12px);
+                border: 1px solid rgba(255, 255, 255, 0.6);
+            }
+            .cartoon-cloud {
+                border-radius: 50px;
+                background: white;
+                position: absolute;
+            }
+            @keyframes soft-sway {
+                0%, 100% { transform: rotate(-2deg); }
+                50% { transform: rotate(2deg); }
+            }
+            @keyframes gentle-bob {
+                0%, 100% { transform: translateY(0px); }
+                50% { transform: translateY(-10px); }
+            }
+            @keyframes river-flow {
+                0% { transform: translateX(-10%); }
+                100% { transform: translateX(10%); }
+            }
+            @keyframes cloud-drift {
+                0% { transform: translateX(-20px); }
+                100% { transform: translateX(20px); }
+            }
+            .animate-sway { animation: soft-sway 6s ease-in-out infinite; }
+            .animate-bob { animation: gentle-bob 4s ease-in-out infinite; }
+            .animate-river { animation: river-flow 15s ease-in-out infinite alternate; }
+            .animate-drift { animation: cloud-drift 10s ease-in-out infinite alternate; }
+            .hand-drawn-border {
+                border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+            }
+            .shroom-cap {
+                border-radius: 50% 50% 10% 10% / 100% 100% 10% 10%;
+            }
+        }
+    </style>
+</head>
+<body class="bg-forest-sky text-forest-deep overflow-x-hidden font-sans">
+<div class="relative min-h-screen flex flex-col forest-gradient overflow-hidden">
+<div class="absolute inset-0 pointer-events-none z-0">
+<div class="absolute bottom-[20%] left-0 w-full h-[30%] bg-[#B5CB99]/40" style="border-radius: 100% 100% 0 0 / 100% 100% 0 0;"></div>
+<div class="absolute bottom-[15%] left-[-20%] w-[140%] h-24 bg-river-blue/40 animate-river blur-sm" style="border-radius: 50% 50% 0 0;"></div>
+<div class="absolute bottom-0 left-0 w-full h-[18%] bg-[#82954B]"></div>
+<div class="absolute bottom-[15%] left-[10%] w-32 h-64 animate-sway origin-bottom">
+<div class="w-48 h-56 bg-forest-green/80 absolute bottom-12 -left-8" style="border-radius: 45% 55% 48% 52% / 61% 40% 60% 39%;"></div>
+<div class="w-4 h-full bg-[#604D31] mx-auto rounded-full"></div>
+</div>
+<div class="absolute bottom-[12%] right-[15%] w-40 h-80 animate-sway origin-bottom" style="animation-delay: -2s;">
+<div class="w-60 h-72 bg-forest-deep/60 absolute bottom-16 -left-10" style="border-radius: 55% 45% 52% 48% / 40% 61% 39% 60%;"></div>
+<div class="w-6 h-full bg-[#4A3728] mx-auto rounded-full"></div>
+</div>
+<div class="absolute bottom-10 left-[40%] animate-bob">
+<div class="w-12 h-10 bg-accent-pink shroom-cap shadow-sm"></div>
+<div class="w-4 h-6 bg-white mx-auto -mt-1 rounded-sm"></div>
+</div>
+<div class="absolute bottom-8 right-[35%] animate-bob" style="animation-delay: -1.5s;">
+<div class="w-16 h-12 bg-orange-200 shroom-cap shadow-sm"></div>
+<div class="w-5 h-8 bg-white mx-auto -mt-1 rounded-sm"></div>
+</div>
+<div class="absolute bottom-12 left-[25%] animate-bob" style="animation-delay: -3s;">
+<div class="w-8 h-7 bg-purple-200 shroom-cap shadow-sm"></div>
+<div class="w-3 h-5 bg-white mx-auto -mt-1 rounded-sm"></div>
+</div>
+<div class="absolute bottom-4 left-[15%] w-1 bg-forest-deep/20 h-12 rounded-full animate-sway origin-bottom"></div>
+<div class="absolute bottom-4 left-[16%] w-1 bg-forest-deep/20 h-10 rounded-full animate-sway origin-bottom" style="animation-delay: 0.5s"></div>
+<div class="absolute bottom-4 right-[20%] w-1 bg-forest-deep/20 h-14 rounded-full animate-sway origin-bottom" style="animation-delay: 1.2s"></div>
+<div class="absolute top-20 left-20 w-32 h-12 bg-white/40 rounded-full blur-md animate-drift"></div>
+<div class="absolute top-40 right-40 w-48 h-16 bg-white/30 rounded-full blur-lg animate-drift" style="animation-delay: -5s"></div>
+</div>
+<header class="relative z-50 flex items-center justify-between px-8 py-10 lg:px-24 max-w-[1400px] mx-auto w-full">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-forest-green text-3xl font-bold">psychology_alt</span>
+<h2 class="text-forest-deep text-2xl font-display font-black tracking-tight">GenMind</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-bold text-forest-deep/60 hover:text-forest-deep transition-colors" href="#">The Grove</a>
+<a class="text-sm font-bold text-forest-deep/60 hover:text-forest-deep transition-colors" href="#">Listen</a>
+<a href="cb.html">
+    <button class="bg-green-600 text-white px-4 py-2 rounded">
+        Open Chat
+    </button>
+</a>
+
+</nav>
+</header>
+<main class="relative z-40 flex-1 flex flex-col justify-center px-8 lg:px-24 max-w-[1400px] mx-auto w-full pb-20">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 items-center">
+<div class="flex flex-col gap-8">
+<div class="space-y-4">
+<div class="inline-block px-4 py-1 rounded-full bg-white/50 text-[11px] font-bold uppercase tracking-widest text-forest-deep border border-white/40">
+                        Safe Haven for Thoughts
+                    </div>
+<h1 class="text-forest-deep text-5xl lg:text-7xl font-display font-black leading-tight">
+                        GenMind: <span class="text-forest-green">Grow Your Inner Peace.</span>
+</h1>
+<p class="text-forest-deep/80 text-lg lg:text-xl font-medium leading-relaxed max-w-lg">
+                        Take a slow walk through your emotions with your personal woodland guide. A gentle space designed for reflection and rest.
+                    </p>
+</div>
+<div class="flex flex-wrap gap-4">
+    <a href="cb.html">
+  <button class="bg-forest-deep text-white px-10 py-5 rounded-full text-lg font-bold shadow-xl hover:bg-forest-green transition-all transform hover:-translate-y-1">
+    Start Talking
+  </button>
+</a>
+
+<button class="bg-white/40 border border-white/60 text-forest-deep px-10 py-5 rounded-full text-lg font-bold backdrop-blur-sm hover:bg-white/60 transition-all">
+                        Just Breathe
+                    </button>
+</div>
+<div class="flex items-center gap-6 mt-4">
+<div class="flex -space-x-3">
+<div class="size-11 rounded-full border-2 border-white bg-cover bg-center shadow-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCZa349JfWJbRSu_unbams6XqDWlTyu9HjxdViQXL5dMUIglgjkI3hZbrQpWNZgoq_dDlP1UjPWKwI_UntxrRudmZyl1twBdKg-RMp1lH_dyd-kMnhsz2--Q1zVwkUdlxpXWmJQYHCYAsREed0CXcHlRWppRMFSRNNzCLpYB50JZem8Y0TDu9JJ0ZJwOUcACyelI2NHCkbyFcKSMo3jBV-qHnVM_oz1sNsLlvAlSOtaTWVSvuwjnvmEF9KQeV_GaNDZ63MqQhPuiTg')"></div>
+<div class="size-11 rounded-full border-2 border-white bg-cover bg-center shadow-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD4rn6yyTwQr1HiASV6fooVgUxScSzCfL8uhOjYdTjNDAn5Ack9dLLfpB04R9VqDEdeK3O3Llk-TKU9R6Chci73F1Shppe5IVLlNICLv3oebk_ChnqtCDiRBEx2CbLkKqalI9i94U3tbUoLQzoJ7QgyxYv1XxebS5hnqItrzcSCfpBkfTk7qqU18mCj02KmvM0igsD3W3FBGzgFHvDUlATKiQltnZH09XdaIUi7Qe0Fu5kEKDX7SpYmmM_cnEwaYcy7fTwQTh7WVEk')"></div>
+<div class="size-11 rounded-full border-2 border-white bg-cover bg-center shadow-sm" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAIoJWVEstMGwtgZE32ByhFkg540SbmRBkB790WdWQihOB4RSYfCwWEyFTbcoy_XJdHZH8gvaSYogahQEfHZ_t8qXyjE5wPuCsKQ9q8WqgjUJch-7CMP60NLsKavkvjSZihIT6zXsK5UQomCJaRiVu9fGWqmxfcNCFzGTvd4jmyigBqOpf5Y9vkHFFwxt3OIYEBBiecXUINOSGHa88eTfFiGbvjUsCE7gQIFghLOyjYCbBkAUuxxb4mofvDIHQeaHlEO8z_TvythWo')"></div>
+</div>
+<p class="text-forest-deep/60 text-sm font-bold">12k souls resting here today</p>
+</div>
+</div>
+<div class="relative flex justify-center lg:justify-end">
+<div class="w-full max-w-[440px] glass-panel rounded-xl shadow-2xl flex flex-col overflow-hidden animate-bob">
+<div class="p-6 flex items-center gap-4 bg-white/30 border-b border-white/40">
+<div class="relative">
+<div class="size-14 rounded-full bg-cover bg-center ring-2 ring-white" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDZnrNAI9iayHUvTmlA6_3aTN4KQUibU2enVIfKDJ4nxthjeU6lVLBoUh0oYwZc2Yg2KIZP4-_yCp27D6BxsTQfu4bTaHBtUQ5x6l1tEso-txVvDs1kPlpZ9PjnYJUs9IXiT2ZVAhedFTilgB0zClLaUfiOaNPj5iICzjSz-jrd9L5hCDl-26npUkcdGwCe0cUwtscFccIr4F5efxQFxS1Y3V4kyMLy8MIcr5fBG-fxrMBEv_ow3xA3s6jLsNdTyBXBUJfYj6iAO3Y')"></div>
+<div class="absolute bottom-0 right-0 size-4 bg-emerald-400 rounded-full border-2 border-white"></div>
+</div>
+<div>
+<h3 class="text-forest-deep text-lg font-bold">Forest Spirit</h3>
+<p class="text-forest-deep/50 text-[10px] uppercase font-black tracking-widest">Listening quietly</p>
+</div>
+</div>
+<div class="p-8 flex flex-col gap-6 min-h-[380px]">
+<div class="flex items-start gap-3">
+<div class="size-9 rounded-full bg-forest-green flex items-center justify-center text-white shrink-0">
+<span class="material-symbols-outlined text-sm">yard</span>
+</div>
+<div class="bg-white/80 p-4 rounded-2xl rounded-tl-none shadow-sm text-sm font-medium leading-relaxed max-w-[80%]">
+                                Welcome back to our clearing. The wind is soft today. How are you feeling within yourself?
+                            </div>
+</div>
+<div class="flex flex-col items-end gap-2">
+<div class="bg-forest-deep text-white p-4 rounded-2xl rounded-tr-none shadow-md text-sm font-medium leading-relaxed max-w-[80%]">
+                                I'm feeling a bit restless. Like I can't find a place to sit still.
+                            </div>
+</div>
+<div class="flex items-center gap-3">
+<div class="flex gap-1.5 p-3 rounded-full bg-white/40 w-fit">
+<span class="size-2 bg-forest-green/60 rounded-full animate-bounce"></span>
+<span class="size-2 bg-forest-green/60 rounded-full animate-bounce [animation-delay:0.2s]"></span>
+<span class="size-2 bg-forest-green/60 rounded-full animate-bounce [animation-delay:0.4s]"></span>
+</div>
+</div>
+</div>
+<div class="p-6 bg-white/20 border-t border-white/40">
+<div class="flex gap-3">
+<input class="flex-1 bg-white/80 border-none rounded-xl px-5 py-4 text-sm focus:ring-2 focus:ring-forest-green/20 placeholder:text-forest-deep/30" placeholder="Type a thought..." type="text"/>
+<button class="size-14 rounded-xl bg-forest-deep text-white flex items-center justify-center hover:bg-forest-green transition-colors shadow-lg">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<section class="relative z-40 px-8 lg:px-24 max-w-[1400px] mx-auto w-full py-16">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="glass-panel p-10 rounded-xl hover:bg-white/50 transition-all group">
+<span class="material-symbols-outlined text-4xl text-forest-green mb-6 block group-hover:scale-110 transition-transform">eco</span>
+<h3 class="text-xl font-bold mb-3">Organic Growth</h3>
+<p class="text-forest-deep/70 text-sm leading-relaxed">Like the moss on stones, we believe in growth that happens slowly and naturally.</p>
+</div>
+<div class="glass-panel p-10 rounded-xl hover:bg-white/50 transition-all group">
+<span class="material-symbols-outlined text-4xl text-blue-400 mb-6 block group-hover:scale-110 transition-transform">water_drop</span>
+<h3 class="text-xl font-bold mb-3">Clear Streams</h3>
+<p class="text-forest-deep/70 text-sm leading-relaxed">Your privacy is as transparent and pure as the mountain spring. No data shared.</p>
+</div>
+<div class="glass-panel p-10 rounded-xl hover:bg-white/50 transition-all group">
+<span class="material-symbols-outlined text-4xl text-accent-pink mb-6 block group-hover:scale-110 transition-transform">spa</span>
+<h3 class="text-xl font-bold mb-3">Rooted Care</h3>
+<p class="text-forest-deep/70 text-sm leading-relaxed">Every session is grounded in evidence-based care disguised as woodland wonder.</p>
+</div>
+</div>
+</section>
+<footer class="relative z-40 px-8 py-12 border-t border-forest-deep/10 bg-white/10 backdrop-blur-md">
+<div class="max-w-[1400px] mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-forest-deep/40">psychology_alt</span>
+<p class="text-xs font-black uppercase tracking-widest text-forest-deep/40">© 2024 GenMind</p>
+</div>
+<div class="flex gap-12">
+<a class="text-xs font-black uppercase tracking-widest text-forest-deep/40 hover:text-forest-green transition-colors" href="#">Privacy</a>
+<a class="text-xs font-black uppercase tracking-widest text-forest-deep/40 hover:text-forest-green transition-colors" href="#">Roots</a>
+<a class="text-xs font-black uppercase tracking-widest text-forest-deep/40 hover:text-forest-green transition-colors" href="#">Support</a>
+</div>
+<div class="flex gap-4">
+<div class="size-8 rounded-full bg-forest-deep/5 flex items-center justify-center text-forest-deep/40 hover:bg-forest-deep hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-lg">temp_preferences_custom</span>
+</div>
+<div class="size-8 rounded-full bg-forest-deep/5 flex items-center justify-center text-forest-deep/40 hover:bg-forest-deep hover:text-white transition-all cursor-pointer">
+<span class="material-symbols-outlined text-lg">psychology</span>
+</div>
+</div>
+</div>
+</footer>
+</div>
+
+</body></html>
